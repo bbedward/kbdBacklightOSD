@@ -4,6 +4,7 @@ import Quickshell
 import qs.Common
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginSettings {
     id: root
@@ -51,7 +52,7 @@ PluginSettings {
         Row {
             width: parent.width
             spacing: Theme.spacingM
-            DankIcon {
+            DIcon {
                 name: sliderSection.iconName
                 size: 22
                 anchors.verticalCenter: parent.verticalCenter
@@ -84,7 +85,7 @@ PluginSettings {
                 opacity: (slider.value !== sliderSection.defaultValue) ? (resetMa.containsMouse ? 1.0 : 0.9) : 0.0
                 visible: opacity > 0
 
-                DankIcon {
+                DIcon {
                     name: "restart_alt"
                     size: 18
                     anchors.centerIn: parent
@@ -104,7 +105,7 @@ PluginSettings {
             }
         }
 
-        DankSlider {
+        DSlider {
             id: slider
             property string settingKey: sliderSection.settingKey
             width: parent.width
@@ -137,7 +138,7 @@ PluginSettings {
             width: parent.width
             spacing: Theme.spacingM
 
-            DankIcon {
+            DIcon {
                 name: toggleSection.iconName
                 size: 22
                 anchors.verticalCenter: parent.verticalCenter
@@ -165,7 +166,7 @@ PluginSettings {
                 width: 52
                 height: 24
                 anchors.verticalCenter: parent.verticalCenter
-                DankToggle {
+                DToggle {
                     id: toggle
                     anchors.centerIn: parent
                     checked: root.loadValue(toggleSection.settingKey, toggleSection.defaultValue)

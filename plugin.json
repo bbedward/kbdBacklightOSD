@@ -4,6 +4,7 @@
     "description": "On-Screen Display popup and keyboard shortcut controls for laptop keyboard backlight brightness",
     "category": "system",
     "version": "1.0.0",
+    "requires_dms": ">=2.0.0",
     "author": "Samir Badaila",
     "icon": "keyboard",
     "type": "daemon",

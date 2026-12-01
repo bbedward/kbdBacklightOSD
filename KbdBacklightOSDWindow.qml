@@ -2,8 +2,9 @@ import QtQuick
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
-DankOSD {
+DOSD {
     id: root
 
     property int brightnessLevel: 0
@@ -49,7 +50,7 @@ DankOSD {
                 x: parent.gap
                 anchors.verticalCenter: parent.verticalCenter
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: root.statusIcon
                     size: Theme.iconSize
@@ -57,7 +58,7 @@ DankOSD {
                 }
             }
 
-            DankSlider {
+            DSlider {
                 id: levelSlider
 
                 width: parent.width - Theme.iconSize - parent.gap * 3
@@ -98,7 +99,7 @@ DankOSD {
                 y: parent.gap
                 anchors.horizontalCenter: parent.horizontalCenter
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: root.statusIcon
                     size: Theme.iconSize
